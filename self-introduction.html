@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自己紹介-山田悠人</title>
+</head>
+<body>
+<h1>自己紹介</h1>
+<h2>プロフィール</h2>
+<p>名前:山田悠人</p>
+<p>年齢:31歳</p>
+<p>出身地:千葉県</p>
+<p>趣味:旅行</p>
+
+<h2>好きなもの</h2>
+<ul>
+    <li>ハンバーグ</li>
+    <li>ラーメン</li>
+    <li>カレー</li>
+</ul>
+
+<h2>今年の目標</h2>
+<ol>
+    <li>PHPを習得する</li>
+    <li>Lalabelを使いこなせるようにする</li>
+    <li>Webアプリケーションを自力で作れるようにする</li>
+</ol>
+
+<h2>リンク</h2>
+<a href="https://github.com/yuto-yamada17" target="_blank">私のGitHub</a>
+
+<h2>好きな風景</h2>
+<img src="C:\Users\drago\OneDrive\画像\landscape.jpg" alt="好きな風景" width="400">
+
+<h2>お問い合わせ</h2>
+<form action="/submit" method="post">
+    <div>
+        <label for="name">お名前:</label>
+        <input type="text" id="name" name="name" required>
+    </div>
+    <div>
+        <label for="category">お問い合わせ種別:</label>
+        <select id="category" name="category">
+            <option value="">-- 選択してください</option>
+            <option value="general">一般的なお問い合わせ</option>
+            <option value="opinion">ご意見・ご要望</option>
+        </select>
+    </div>
+    <div>
+        <label for="question">お問い合わせ内容:</label>
+        <textarea id="question" name="question" rows="5" required></textarea>
+    </div>
+    <div>
+    <button type="submit">送信する</button>
+    </div>
+
+</form>
+</body>
+</html>
